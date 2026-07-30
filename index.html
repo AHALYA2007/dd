@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DIGITAL DEMOCRACY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+</body>
+<body class="page-center">
+    <div class="container" style="max-width:560px;">
+        <div class="flag-header">
+            <div class="saffron" style="width:33.33%;float:left"></div>
+            <div class="white" style="width:33.33%;float:left"></div>
+            <div class="green" style="width:33.33%;float:left"></div>
+        </div>
+
+        <div class="hero">
+            <img src="assets/parliament.png" alt="Parliament" />
+            <div>
+                <h1 data-i18n="indexTitle">Welcome to DIGITAL DEMOCRACY</h1>
+                <p data-i18n="selectLanguage">Select Language:</p>
+            </div>
+        </div>
+
+        <div class="lang-group">
+            <button class="btn" onclick="setLanguage('en')" data-i18n="btnEnglish">English</button>
+            <button class="btn" onclick="setLanguage('ta')" data-i18n="btnTamil">Tamil</button>
+            <button class="btn" onclick="setLanguage('hi')" data-i18n="btnHindi">Hindi</button>
+        </div>
+
+        <div style="margin-top:18px; text-align:center;">
+            <a id="continueBtn" data-i18n="continueBtn" href="login.html" class="btn">Continue</a>
+        </div>
+
+    </div>
+
+    <script src="scripts/lang.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register - Digital Democracy</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <div class="container">
+    <h2 data-i18n="registerTitle">Register as:</h2>
+    <button id="citizenRegisterBtn" data-i18n="citizenBtn">Citizen</button>
+    <button id="politicianRegisterBtn" data-i18n="politicianBtn">Politician</button>
+
+    <div id="registerForm" style="display:none;">
+      <input type="text" id="regUsername" placeholder="Username" />
+      <input type="password" id="regPassword" placeholder="Password" />
+      <button id="submitRegisterBtn" data-i18n="registerBtn">Register</button>
+    </div>
+  </div>
+
+  <script src="scripts/lang.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
